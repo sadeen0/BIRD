@@ -1,0 +1,17 @@
+======================================
+  BIRD CODE COVERAGE REPORT
+  ENCS5337 - Chip Design Verification
+  Date: 2026-06-18
+  Tool: Synopsys VCS T-2022.06-SP2 + URG
+======================================
+
+  TOTAL SCORE : 83.01%
+  LINE        : 91.74%
+  CONDITION   : 65.85%
+  TOGGLE      : 63.21%
+  FSM         : 100.00%
+  BRANCH      : 77.27%
+  GROUP       : 100.00%
+
+  Full detailed report: coverage_report/dashboard.txt
+======================================

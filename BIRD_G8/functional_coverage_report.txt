@@ -1,0 +1,18 @@
+======================================
+  BIRD FUNCTIONAL COVERAGE REPORT
+  ENCS5337 - Chip Design Verification
+  Date: 2026-06-18
+  Tool: Synopsys VCS T-2022.06-SP2
+======================================
+
+  cg_traffic_type   : 100.0%
+  cg_payload_len    : 100.0%
+  cg_frag_num       : 100.0%
+  cg_seq_num        : 100.0%
+  cg_reserved       : 100.0%
+  cg_backpressure   : 100.0%
+  cg_reset          : 100.0%
+  cg_traffic_x_frag : 100.0%
+
+  TOTAL             : 100.0%
+======================================
